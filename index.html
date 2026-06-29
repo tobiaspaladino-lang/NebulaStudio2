@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEBULA STUDIO — Agencia de Diseño Multimedial</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="star-bg"></canvas>
+
+  <header>
+    <a href="#" class="logo">
+      <div class="logo-icon">🪐</div>
+      <div class="logo-text">NEBULA <span>STUDIO</span></div>
+    </a>
+    <nav>
+      <a href="#about">Nosotros</a>
+      <a href="#team">Equipo</a>
+      <a href="#services">Servicios</a>
+      <a href="#showcase">Trabajos</a>
+      <a href="#canvas-section">Universo</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="hero">
+      <p class="hero-label">Agencia de Diseño Multimedial</p>
+      <h1 class="hero-title">Diseñamos desde<br>las estrellas</h1>
+      <p class="hero-sub">
+        Creamos experiencias digitales que trascienden los límites del espacio y el tiempo.
+        Cada proyecto es una constelación de creatividad, tecnología y visión.
+      </p>
+      <a href="#about" class="btn-nebula">Explorar el universo</a>
+    </section>
+
+    <section id="canvas-section">
+      <p class="section-label">Sistema Solar Interactivo</p>
+      <h2>UNIVERSO NEBULA</h2>
+      <p>Arrastrá el mouse para rotar la cámara · Usá la rueda para hacer zoom</p>
+      <div id="p5-canvas-container"></div>
+    </section>
+
+   
+    <section id="about">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-5 reveal">
+            <div class="about-img">🌌</div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <p class="section-label">Quiénes somos</p>
+            <h2 class="section-title">Nacimos en órbita,<br>diseñamos para la Tierra</h2>
+            <div class="divider"></div>
+            <p class="section-text">
+              Nebula Studio es una agencia de diseño multimedial fundada con una visión clara: llevar la grandiosidad del cosmos
+              a cada pixel que creamos. Combinamos diseño visual, programación creativa y estrategia digital para construir
+              marcas que brillan con luz propia.
+            </p>
+            <p class="section-text mt-3">
+              Nuestro equipo trabaja en la intersección del arte y la tecnología, explorando nuevas formas de comunicación
+              visual que capturan la imaginación y generan impacto duradero.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="team">
+      <div class="container">
+        <p class="section-label reveal">El Equipo</p>
+        <h2 class="section-title reveal">Los astronautas<br>del diseño</h2>
+        <div class="divider mx-auto reveal"></div>
+
+        <div class="row g-4 mt-2 justify-content-center">
+
+          
+          <div class="col-md-4 reveal">
+            <div class="team-card">
+              <img src="img/foto_toto.jpg" class="team-avatar" alt="TOTO">
+              <p class="team-name">Paladino, Tobias</p>
+              <p class="team-role">Director Creativo</p>
+              <p class="team-bio">
+                Diseñador gráfico con especialización en motion design y experiencias interactivas.
+                Apasionado por la astronomía y el arte.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="services">
+      <div class="container">
+        <p class="section-label reveal">Lo que hacemos</p>
+        <h2 class="section-title reveal">Nuestros servicios</h2>
+        <div class="divider mx-auto reveal"></div>
+
+        <div class="row g-4 mt-2">
+
+          <div class="col-6 col-md-3 reveal">
+            <div class="service-pill">
+              <span class="service-icon">🎬</span>
+              <h3>Motion Design</h3>
+              <p>Animaciones que dan vida a marcas y narrativas digitales con movimiento intencional.</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3 reveal">
+            <div class="service-pill">
+              <span class="service-icon">🌐</span>
+              <h3>Web Design</h3>
+              <p>Sitios web con identidad visual fuerte, diseñados con código limpio y experiencia de usuario.</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3 reveal">
+            <div class="service-pill">
+              <span class="service-icon">🪐</span>
+              <h3>Experiencias 3D</h3>
+              <p>Escenas interactivas y visualizaciones tridimensionales para web e instalaciones.</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3 reveal">
+            <div class="service-pill">
+              <span class="service-icon">✦</span>
+              <h3>Branding</h3>
+              <p>Identidades visuales coherentes y memorables que posicionan a las marcas en órbita propia.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="showcase">
+      <div class="container">
+        <p class="section-label reveal">Portafolio</p>
+        <h2 class="section-title reveal">Trabajos de la agencia</h2>
+        <div class="divider mx-auto reveal"></div>
+        <p class="section-text mx-auto text-center reveal" style="margin-bottom:2rem;">
+          Arrastrá las tarjetas de proyectos hacia la zona de presentación para explorarlos.
+        </p>
+
+       
+        <div id="drag-source" class="reveal">
+          <div class="draggable-card" draggable="true" data-project="Cosmos Brand">🌟 Cosmos Brand</div>
+          <div class="draggable-card" draggable="true" data-project="Orbital App">🛸 Orbital App</div>
+          <div class="draggable-card" draggable="true" data-project="Nebula Web">🌌 Nebula Web</div>
+          <div class="draggable-card" draggable="true" data-project="Stardust Motion">✨ Stardust Motion</div>
+          <div class="draggable-card" draggable="true" data-project="Pulsar Identidad">💫 Pulsar Identidad</div>
+        </div>
+
+        <p class="drag-hint reveal">↓ Soltá aquí para ver el proyecto</p>
+
+        <div id="drop-zone" class="reveal">
+          <p style="color:var(--text-muted); font-size:.85rem; position:absolute;">
+            Zona de presentación — Arrastrá un proyecto aquí
+          </p>
+        </div>
+
+        <div id="project-info" style="margin-top:1.5rem; text-align:center; min-height:60px;"></div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>
+    <div class="footer-logo">NEBULA <span>STUDIO</span></div>
+    <p style="color:var(--text-muted); font-size:.85rem; margin-bottom:1rem;">
+      Diseñamos desde las estrellas · Buenos Aires, Argentina
+    </p>
+
+    <div class="footer-cursada">
+      <div><strong>CARRERA:</strong> Diseño Multimedial</div>
+      <div><strong>MATERIA:</strong> Diseño y Programación Web I</div>
+      <div><strong>TURNO:</strong> Tarde</div>
+      <div><strong>COMISIÓN:</strong> DMT3AP</div>
+      <div><strong>DOCENTE:</strong> Cruz Jonathan Emanuel</div>
+      <div><strong>MES Y AÑO:</strong> Junio 2026</div>
+      <div><strong>CARÁCTER:</strong> Segundo Parcial Domiciliario</div>
+      <div style="margin-top:.5rem;">
+        <strong>INTEGRANTES:</strong> Paladino, Tobias 
+      </div>
+    </div>
+
+    <p class="footer-copy">© 2026 Nebula Studio — Todos los derechos reservados</p>
+  </footer>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <script src="sketch.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>
